@@ -1,7 +1,7 @@
 public class App {
     public static void main(String[] args) throws Exception {
         int num = 0;
-        int contador = 0;
+        int contador = 1;
         boolean correcto = false;
         while (!correcto) {
             try {
